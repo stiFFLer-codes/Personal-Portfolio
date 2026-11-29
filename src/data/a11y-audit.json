@@ -1,5 +1,5 @@
 {
-  "date": "25 Nov 2026",
+  "date": "29 Nov 2026",
   "tool": "axe-core 4.14.1",
   "pages": [
     {
@@ -7,8 +7,8 @@
       "passes": 47,
       "violations": [],
       "keyboard": {
-        "reached": 62,
-        "total": 62
+        "reached": 68,
+        "total": 68
       }
     },
     {
@@ -25,8 +25,8 @@
       "passes": 36,
       "violations": [],
       "keyboard": {
-        "reached": 21,
-        "total": 21
+        "reached": 24,
+        "total": 24
       }
     },
     {
@@ -117,6 +117,15 @@
       "keyboard": {
         "reached": 14,
         "total": 14
+      }
+    },
+    {
+      "path": "/projects/slow-and-steady/",
+      "passes": 38,
+      "violations": [],
+      "keyboard": {
+        "reached": 16,
+        "total": 16
       }
     },
     {
