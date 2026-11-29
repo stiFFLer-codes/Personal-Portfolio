@@ -61,7 +61,7 @@ export interface Credential {
 
 export const EDUCATION: Credential[] = [
   {
-    date: '2026',
+    date: '2022 – 2026',
     title: 'Bachelor of Technology, Artificial Intelligence (AI) and Data Science',
     where: 'A. D. Patel Institute of Technology, CVM University, Anand',
     todo: 'a redacted degree certificate or a university verification link, if you want this line checkable.',

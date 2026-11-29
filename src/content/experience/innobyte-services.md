@@ -5,7 +5,7 @@ start: 2025-06-01
 end: 2025-07-01
 summary: 'Internship, June to July 2025. Exploratory analysis of an Amazon India sales report, 128,976 line items across 120,229 orders.'
 project: 'amazon-sales-analysis'
-order: 2
+order: 3
 ---
 
 Built a reusable, generic CSV analysis tool (`analyze.py`) that automatically infers
