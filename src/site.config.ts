@@ -61,7 +61,7 @@ export interface Credential {
 
 export const EDUCATION: Credential[] = [
   {
-    date: '2026',
+    date: '2022 – 2026',
     title: 'Bachelor of Technology, Artificial Intelligence (AI) and Data Science',
     where: 'A. D. Patel Institute of Technology, CVM University, Anand',
     todo: 'a redacted degree certificate or a university verification link, if you want this line checkable.',
@@ -98,13 +98,19 @@ export const CERTIFICATIONS: Credential[] = [
     proof: 'https://certificates.mooc.fi/validate/i1o2gbgn5',
   },
   {
+    date: 'Nov 2026',
+    title: 'AWS Certified Cloud Practitioner',
+    // AWS's own verification page for the validation number on the certificate.
+    proof: 'https://cp.certmetrics.com/amazon/en/public/verify/credential/55a0983bfccb4961b63847bfaa856ae9',
+  },
+  {
     date: 'Jun 2026',
     title: 'AWS Certified Machine Learning Engineer – Associate',
-    todo: 'the AWS / Credly verification link.',
+    proof: 'https://cp.certmetrics.com/amazon/en/public/verify/credential/bb0b954b110d4edd80bf4c84da1b48c7',
   },
   {
     date: 'Apr 2026',
     title: 'AWS Certified AI Practitioner',
-    todo: 'the AWS / Credly verification link.',
+    proof: 'https://cp.certmetrics.com/amazon/en/public/verify/credential/c79285b57b404090a848c4ac93797a36',
   },
 ];
